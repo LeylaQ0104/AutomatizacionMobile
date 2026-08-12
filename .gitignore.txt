@@ -1,0 +1,15 @@
+# Compilación y Reportes de Maven
+/target/
+*.log
+
+# Archivos de Entorno
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# Archivos del SO
+.DS_Store
+Thumbs.db
